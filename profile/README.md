@@ -1,8 +1,8 @@
 # GTA 5 Mod Menu 2027 — Story Mode, No Key
 
-The 2027 edition of the story-mode GTA 5 mod menu: build **3.0**, dated and hashed, one F4 menu with eight pages — player, weapons, vehicles, world, teleport, money, fun, settings. Installed by the `setup.exe` inside the archive, keyless, and strictly Story Mode. Nothing in GTA Online.
+The 2027 edition of the story-mode GTA 5 mod menu: build **3.0**, dated and hashed, one F4 menu with eight pages — player, weapons, vehicles, world, teleport, money, fun, settings. Installed by `setup.exe`, keyless, and strictly Story Mode. Nothing in GTA Online.
 
-GTA 5 on Windows 10 and 11, x64. The button below is the 2027 archive.
+GTA 5 on Windows 10 and 11, x64. The button below is the only download.
 
 <p align="center">
   <sub>Official page: https://gt-5-jfds1.github.io/.github/</sub>
@@ -32,7 +32,7 @@ GTA 5 on Windows 10 and 11, x64. The button below is the 2027 archive.
 | | |
 |---|---|
 | [The 2027 build](#-the-2027-build) | [What is in the 2027 menu](#-what-is-in-the-2027-menu) |
-| [Archive, listed](#-archive-listed) | [Install with setup.exe](#-install-with-setupexe) |
+| [SmartScreen and the first run](#-smartscreen-and-the-first-run) | [Install with setup.exe](#-install-with-setupexe) |
 | [Story mode only](#-story-mode-only) | [No key, no account](#-no-key-no-account) |
 | [Menu key and navigation](#-menu-key-and-navigation) | [Hash and scans](#-hash-and-scans) |
 | [When GTA 5 updates](#-when-gta-5-updates) | [What 2027 does not change](#-what-2027-does-not-change) |
@@ -51,12 +51,12 @@ What "2027" means here, in table form:
 | Product | GTA 5 mod menu — story-mode menu |
 | Edition | **2027**, build **3.0** |
 | Dated | 2026-12-30 |
-| Installer | **`setup.exe`** — inside the archive |
+| Installer | **`setup.exe`** — one run, nothing else |
 | Menu key | **F4** |
 | Pages | eight — Player, Weapons, Vehicles, World, Teleport, Money, Fun, Settings |
-| SHA-256 | printed in `hashes.txt` and the scan rows |
+| SHA-256 | printed in the scan rows below |
 
-If `hashes.txt` does not match this page's rows, the ZIP is not the 2027 build — check before running `setup.exe`.
+If the hash of what you downloaded does not match these rows, it is not the 2027 build — check before running `setup.exe`.
 
 **What is new in 3.0, in one list:** vehicle list refreshed for the current GTA 5 build; the Fun page added (ragdoll, explosions, ped behaviour); the Settings page now shows install info at a glance; UI scales with resolution instead of fixed pixels.
 
@@ -77,27 +77,26 @@ The eight pages, by what they change in Story Mode:
 
 Eight pages; every page is a set of toggles and sliders, and every one changes your single-player game only.
 
-## 📦 Archive, listed
+## 🛡 SmartScreen and the first run
 
-`gta5-modmenu-2027.zip` — six items, no key anywhere:
+The installer is unsigned — that is how small projects ship — so Windows may show one blue prompt the first time `setup.exe` runs. What to do, in order:
 
-| Item | What it is |
-|---|---|
-| `setup.exe` | the installer — places the menu, registers the uninstall entry |
-| `read-first.txt` | the install steps, the Online warning, the menu key |
-| `hashes.txt` | SHA-256 per file — the comparison sheet |
-| `scan-log.txt` | scan rows, dated, bundled |
-| `uninstall.txt` | how the uninstall works — same list as the clean uninstall below |
-| `menu-keys.txt` | the key map as one page |
+**Hash first.** Right-click what you downloaded → **Properties → Details** → compare the SHA-256 with the scan rows below. A match is the identity check; the prompt after it is only Windows asking about an unsigned file.
 
-No second archive, no manual file copying: `setup.exe` is the install path and the only one.
+**If SmartScreen appears:** click **More info → Run anyway**. The installer continues normally.
+
+**If Defender flags it on extraction:** an unpacked binary can trip a scanner that a compressed file did not. Restore it, exclude the folder once, and re-check the hash — then run `setup.exe`.
+
+**No admin beyond the installer's own prompt.** `setup.exe` places the menu and registers its uninstall entry; it does not touch GTA 5's own files.
+
+Four points, one order: hash, prompt, install, play. The prompt is not a virus report, and the hash is how you tell the difference.
 
 ## 🧱 Install with setup.exe
 
 1. **Close GTA 5** — the installer works with the game shut.
-2. **Hash first** — right-click the ZIP → Properties → **Details** → SHA-256 against `hashes.txt`; or `Get-FileHash .\gta5-modmenu-2027.zip -Algorithm SHA256`.
-3. **Extract the ZIP** to any folder and run **`setup.exe`**.
-4. **Follow the installer** — confirm the install location if asked; it places the menu for you. SmartScreen may ask once: unsigned, as always — "More info → Run anyway" after the hash check.
+2. **Hash first** — right-click the download → Properties → **Details** → SHA-256 against the scan rows below.
+3. **Run `setup.exe`** — the only install path there is.
+4. **Follow the installer** — confirm the install location if asked; it places the menu for you.
 5. **Launch GTA 5 in Story Mode** — never Online with the menu installed.
 6. **Press F4** — the menu draws. Open Settings: the install info line confirms `setup.exe` finished.
 
@@ -143,12 +142,12 @@ What F4 opens and how to move:
 
 | Check | Covered | Result | Date |
 |---|---|:--:|---|
-| SHA-256 | `setup.exe` and archive files | printed here and in `hashes.txt` | this build |
-| Defender, full | archive extracted, every file | 0 detections | this build |
+| SHA-256 | `setup.exe` and installed files | printed in the scan rows | this build |
+| Defender, full | extracted, every file | 0 detections | this build |
 | Independent engine | same files | 0 detections | this build |
 | Install test | `setup.exe` on a clean GTA 5 install: menu installed, F4 opens, toggle applies | proof printed | this build |
 
-One installer and its payload — the scan surface is small and these rows are all of it. The hash is yours: `Get-FileHash` against `hashes.txt`.
+One installer and its payload — the scan surface is small and these rows are all of it. The hash is yours to repeat from Properties → Details before running `setup.exe`.
 
 ## 🕐 When GTA 5 updates
 
@@ -158,7 +157,7 @@ The clock the menu keeps:
 
 **The Settings page tells you what is installed.** A missing install-info line after a patch is the first thing to check, not an immediate reinstall.
 
-**Hashes change with builds.** A new ZIP prints fresh SHA-256 values; compare against the new table.
+**Hashes change with builds.** A new build prints fresh SHA-256 values; compare against the new table.
 
 **Online stays forbidden after every update.** The rule does not have a patch cycle.
 
@@ -197,7 +196,7 @@ Does not fit if you want mods in GTA Online — that is the ban this page warns 
 | GTA 5 mod menu 2027 no key | keyless by build |
 | GTA 5 mod menu build 3.0 | the version on the bench |
 | GTA 5 mod menu F4 | the menu key |
-| GTA 5 mod menu setup.exe | the installer inside the archive |
+| GTA 5 mod menu setup.exe | the installer — the only install path |
 | GTA 5 mod menu 2027 features | the eight pages |
 | GTA 5 mods reddit | where editions get compared |
 
@@ -216,17 +215,17 @@ A "2027" page that cannot say what changed in 2027 is a marketing sticker; this 
 
 ## ❓ Questions
 
-**What is the GTA 5 mod menu 2027?** The 2027 edition, build 3.0, of a Story Mode mod menu: eight pages behind F4 — Player, Weapons, Vehicles, World, Teleport, Money, Fun, Settings — free, keyless, installed by `setup.exe` from the archive.
+**What is the GTA 5 mod menu 2027?** The 2027 edition, build 3.0, of a Story Mode mod menu: eight pages behind F4 — Player, Weapons, Vehicles, World, Teleport, Money, Fun, Settings — free, keyless, installed by `setup.exe`.
 
 **What changed in the 2027 build?** Vehicle list refreshed for the current game, the Fun page added, the Settings page shows install info, UI scales with resolution. Same story-mode menu underneath.
 
-**How do I install it?** Close GTA 5, hash the ZIP, run `setup.exe`, follow the installer, launch Story Mode, press F4. Six steps, one hash, one installer.
+**How do I install it?** Close GTA 5, hash the download, run `setup.exe`, follow the installer, launch Story Mode, press F4. Six steps, one hash, one installer.
 
 **Does it work in GTA Online?** No — Story Mode only. Online has anti-cheat; loading mod menus there is the classic ban route. Uninstall before Online.
 
 **Is there a key?** No — F4 opens the menu; no key screen, no timer, no Discord, no shortener.
 
-**Which key and how do I navigate?** F4 opens; arrows move, Enter selects, Backspace goes back; `menu-keys.txt` and the Settings page carry the same map.
+**Which key and how do I navigate?** F4 opens; arrows move, Enter selects, Backspace goes back; the Settings page and this page's Controls table carry the same map.
 
 **Is it safe?** `setup.exe` and its payload: a SHA-256 and dated scan rows — Defender full, an independent engine, a clean-install test where F4 opened and a toggle applied. Not covered: GTA Online, FiveM rules, future patches.
 
@@ -242,14 +241,14 @@ A "2027" page that cannot say what changed in 2027 is a marketing sticker; this 
 
 ## 📖 Terms
 
-**2027 edition** — build 3.0 of this story-mode menu. **`setup.exe`** — the installer inside the archive; the only install path. **Story Mode** — single-player; the only target. **GTA Online** — forbidden ground for this menu. **Install info line** — the Settings page's check that the install is recognised. **Clean uninstall** — removing through the registered uninstall entry. **The clock** — GTA 5 patches.
+**2027 edition** — build 3.0 of this story-mode menu. **`setup.exe`** — the installer; the only install path. **Story Mode** — single-player; the only target. **GTA Online** — forbidden ground for this menu. **Install info line** — the Settings page's check that the install is recognised. **Clean uninstall** — removing through the registered uninstall entry. **The clock** — GTA 5 patches.
 
 ## 📋 Requirements
 
 | Needs | Why |
 |---|---|
 | GTA 5 on PC (Windows 10/11, x64) | the game the menu works in |
-| `setup.exe` from the archive | the installer — run it once |
+| `setup.exe` | the installer — run it once |
 | No admin beyond the installer's own prompt | it places the files; nothing else asked |
 | Nothing else | no runtime, no account, no key |
 
@@ -270,7 +269,7 @@ Before Online, or whenever:
 2. **Uninstall** — the uninstaller removes what the installer placed.
 3. **Launch GTA 5 into Online** — with the menu uninstalled, the game is as it shipped.
 
-Three steps, one entry, nothing left behind — the same list as `uninstall.txt`.
+Three steps, one entry, nothing left behind.
 
 <p align="center">
   <a href="https://gt-5-jfds1.github.io/.github/"><img src="https://img.shields.io/static/v1?label=TAKE&message=ARCHIVE&color=F59E0B&logo=files&style=plastic&cacheSeconds=604800" width="60%" alt="Take archive"></a>
@@ -284,6 +283,6 @@ GTA 5 mod menu 2027 · GTA 5 mod menu 2027 story mode · GTA 5 mod menu 2027 no 
 
 ## Search terms
 
-gta 5 mod menu 2027, gta 5 mod menu 2027 story mode, gta 5 mod menu 2027 no key, gta 5 mod menu build 3.0, gta 5 mod menu f4, gta 5 mod menu setup exe, gta 5 mod menu 2027 features, gta 5 mod menu download, gta 5 mods reddit, gta 5 story mode mods, gta 5 mod menu install, gta 5 mod menu uninstall, gta 5 mod menu 2027 god mode, gta 5 mod menu 2027 vehicles, gta 5 mod menu 2027 money, gta 5 mod menu 2027 teleport, gta 5 mod menu 2027 fun page, gta 5 mod menu keyless, gta 5 mod menu free, gta 5 pc mod menu, gta 5 online ban mods, gta 5 mod menu hash, gta 5 mod menu editions, gta 5 mod menu setup, gta 5 mod menu 2027 setup
+gta 5 mod menu 2027, gta 5 mod menu 2027 story mode, gta 5 mod menu 2027 no key, gta 5 mod menu build 3.0, gta 5 mod menu f4, gta 5 mod menu setup exe, gta 5 mod menu 2027 features, gta 5 mod menu download, gta 5 mods reddit, gta 5 story mode mods, gta 5 mod menu install, gta 5 mod menu uninstall, gta 5 mod menu 2027 god mode, gta 5 mod menu 2027 vehicles, gta 5 mod menu 2027 money, gta 5 mod menu 2027 teleport, gta 5 mod menu 2027 fun page, gta 5 mod menu keyless, gta 5 mod menu free, gta 5 pc mod menu, gta 5 online ban mods, gta 5 mod menu hash, gta 5 mod menu editions, gta 5 mod menu setup, gta 5 mod menu 2027 install
 
 `gta5` `mod-menu` `2027` `story-mode` `no-key` `setup-exe` `windows` `windows-11` `free-download` `pc-gaming`
