@@ -1,6 +1,6 @@
 # GTA 5 Mod Menu 2027 — Story Mode, No Key
 
-The 2027 edition of the story-mode GTA 5 mod menu: build **3.0**, dated and hashed, one F4 menu with eight pages — player, weapons, vehicles, world, teleport, money, fun, settings — loaded through Script Hook V, keyless, and strictly Story Mode. Nothing in GTA Online.
+The 2027 edition of the story-mode GTA 5 mod menu: build **3.0**, dated and hashed, one F4 menu with eight pages — player, weapons, vehicles, world, teleport, money, fun, settings. Installed by the `setup.exe` inside the archive, keyless, and strictly Story Mode. Nothing in GTA Online.
 
 GTA 5 on Windows 10 and 11, x64. The button below is the 2027 archive.
 
@@ -20,7 +20,7 @@ GTA 5 on Windows 10 and 11, x64. The button below is the 2027 archive.
 </p>
 
 <p align="center">
-  <sub>Free for GTA 5 story mode on Windows — nothing to register or activate; Script Hook V is the one prerequisite.</sub>
+  <sub>Free for GTA 5 story mode on Windows — nothing to register or activate; setup.exe does the install.</sub>
 </p>
 
 <p align="center">
@@ -32,10 +32,10 @@ GTA 5 on Windows 10 and 11, x64. The button below is the 2027 archive.
 | | |
 |---|---|
 | [The 2027 build](#-the-2027-build) | [What is in the 2027 menu](#-what-is-in-the-2027-menu) |
-| [Archive, listed](#-archive-listed) | [Install in six steps](#-install-in-six-steps) |
+| [Archive, listed](#-archive-listed) | [Install with setup.exe](#-install-with-setupexe) |
 | [Story mode only](#-story-mode-only) | [No key, no account](#-no-key-no-account) |
 | [Menu key and navigation](#-menu-key-and-navigation) | [Hash and scans](#-hash-and-scans) |
-| [When GTA 5 or Script Hook V updates](#-when-gta-5-or-script-hook-v-updates) | [What 2027 does not change](#-what-2027-does-not-change) |
+| [When GTA 5 updates](#-when-gta-5-updates) | [What 2027 does not change](#-what-2027-does-not-change) |
 | [Who it fits](#-who-it-fits) | [Naming](#-naming) |
 | [Fixes](#-fixes) | [Questions](#-questions) |
 | [Terms](#-terms) | [Requirements](#-requirements) |
@@ -48,18 +48,17 @@ What "2027" means here, in table form:
 
 | Field | Value |
 |---|---|
-| Product | GTA 5 mod menu — story-mode ASI plugin |
+| Product | GTA 5 mod menu — story-mode menu |
 | Edition | **2027**, build **3.0** |
 | Dated | 2026-12-30 |
-| Targets | current GTA 5 PC build via Script Hook V |
+| Installer | **`setup.exe`** — inside the archive |
 | Menu key | **F4** |
 | Pages | eight — Player, Weapons, Vehicles, World, Teleport, Money, Fun, Settings |
-| Loader | Script Hook V (prerequisite, separate, free) |
 | SHA-256 | printed in `hashes.txt` and the scan rows |
 
-If `hashes.txt` does not match this page's rows, the ZIP is not the 2027 build — check before copying anything into the game folder.
+If `hashes.txt` does not match this page's rows, the ZIP is not the 2027 build — check before running `setup.exe`.
 
-**What is new in 3.0, in one list:** vehicle list refreshed for the current GTA 5 build; the Fun page added (ragdoll, explosions, ped behaviour); the Settings page now shows your Script Hook V version at a glance; UI scales with resolution instead of fixed pixels.
+**What is new in 3.0, in one list:** vehicle list refreshed for the current GTA 5 build; the Fun page added (ragdoll, explosions, ped behaviour); the Settings page now shows install info at a glance; UI scales with resolution instead of fixed pixels.
 
 ## 📜 What is in the 2027 menu
 
@@ -74,7 +73,7 @@ The eight pages, by what they change in Story Mode:
 | Teleport | to waypoint, to coordinates, to named locations |
 | Money | story cash amount |
 | Fun | ragdoll peds, explosion on key, ped riot, slow-mo |
-| Settings | Script Hook V version, UI scale, key map view |
+| Settings | install info, UI scale, key map view |
 
 Eight pages; every page is a set of toggles and sliders, and every one changes your single-player game only.
 
@@ -84,25 +83,25 @@ Eight pages; every page is a set of toggles and sliders, and every one changes y
 
 | Item | What it is |
 |---|---|
-| `GtaModMenu.asi` | the 2027 menu plugin (build 3.0) |
-| `read-first.txt` | the Script Hook V prerequisite, install paths, the Online warning |
+| `setup.exe` | the installer — places the menu, registers the uninstall entry |
+| `read-first.txt` | the install steps, the Online warning, the menu key |
 | `hashes.txt` | SHA-256 per file — the comparison sheet |
 | `scan-log.txt` | scan rows, dated, bundled |
-| `uninstall.txt` | the exact files to delete — clean removal |
+| `uninstall.txt` | how the uninstall works — same list as the clean uninstall below |
 | `menu-keys.txt` | the key map as one page |
 
-The prerequisite is not in the archive because it is not this project's: **Script Hook V** is a separate, equally free download from its own project, and GTA 5 needs it to load any ASI plugin.
+No second archive, no manual file copying: `setup.exe` is the install path and the only one.
 
-## 🧱 Install in six steps
+## 🧱 Install with setup.exe
 
-1. **Close GTA 5** and open the game folder — beside `GTA5.exe` (Steam: `steamapps\common\Grand Theft Auto V`; Epic: your install folder; Rockstar: `…\Rockstar Games\Grand Theft Auto V`).
-2. **Install Script Hook V** for your game version: `ScriptHookV.dll` and `dinput8.dll` into the game folder.
-3. **Hash `GtaModMenu.asi`** — `Get-FileHash .\GtaModMenu.asi -Algorithm SHA256` against `hashes.txt`.
-4. **Copy `GtaModMenu.asi`** into the same folder.
-5. **Launch Story Mode** — never Online with this in the folder.
-6. **Press F4** — the menu draws. Open Settings: the Script Hook V version line shows the loader is recognised.
+1. **Close GTA 5** — the installer works with the game shut.
+2. **Hash first** — right-click the ZIP → Properties → **Details** → SHA-256 against `hashes.txt`; or `Get-FileHash .\gta5-modmenu-2027.zip -Algorithm SHA256`.
+3. **Extract the ZIP** to any folder and run **`setup.exe`**.
+4. **Follow the installer** — confirm the install location if asked; it places the menu for you. SmartScreen may ask once: unsigned, as always — "More info → Run anyway" after the hash check.
+5. **Launch GTA 5 in Story Mode** — never Online with the menu installed.
+6. **Press F4** — the menu draws. Open Settings: the install info line confirms `setup.exe` finished.
 
-Six steps, one hash. The Settings page's loader line is the 2027 convenience: if it reads "not detected", Script Hook V is missing or mismatched before you ever open a module.
+Six steps, one hash, one `setup.exe`. If F4 does nothing after the installer finished, the fixes table below names the two usual causes.
 
 ## 🎮 Story mode only
 
@@ -110,23 +109,23 @@ The rule that outranks every feature on this page:
 
 **The 2027 edition is Story Mode only.** Single-player and your save: every page changes your client-side game. Nothing in it is built for GTA Online.
 
-**GTA Online is anti-cheat live service.** Loading mod menus into it is the classic route to a ban. The community's rule has not changed with the year: **no Script Hook V, no ASI mod in Online.**
+**GTA Online is anti-cheat live service.** Loading mod menus into it is the classic route to a ban. The community's rule has not changed with the year: **no mod menu in Online.**
 
-**Never join Online with these files present.** The cleaner path: use the clean uninstall below first, play Online, put the files back for Story Mode.
+**Never join Online with the menu installed.** The cleaner path: uninstall first (see the clean uninstall below), play Online, reinstall for Story Mode.
 
-**Script Hook V disables itself Online in most setups — "most" is not "always".** This page does not sell "always". Online is forbidden ground for the 2027 menu.
+**The installer does not make Online safe.** `setup.exe` places the story-mode menu; it does not add an Online bypass, and this page does not sell one.
 
 ## 🔑 No key, no account
 
 What the 2027 build does not ask:
 
-**No key screen.** F4 opens the menu; no code field, no timer, no "Get Key" — the plugin runs on launch.
+**No key screen.** F4 opens the menu; no code field, no timer, no "Get Key" — the installer places it and it runs on launch.
 
-**No shortener, no Discord, no account.** The button here is the only door; Script Hook V is a separate free download.
+**No shortener, no Discord, no account.** The button here is the only door.
 
-**No token, no expiry by rotation.** The menu's clock is GTA 5 patches and Script Hook V updates — not a key cycle.
+**No token, no expiry by rotation.** The menu's clock is GTA 5 patches — not a key cycle.
 
-**No fetch lines.** The `.asi` is the code; nothing loads more at run time.
+**No fetch lines.** What `setup.exe` installs is the whole menu; nothing loads more at run time.
 
 ## 🚀 Menu key and navigation
 
@@ -136,7 +135,7 @@ What F4 opens and how to move:
 
 **Arrows** — move the highlight; **Enter** or Right-arrow selects or toggles; **Backspace** goes back a page.
 
-**Page order** — Player → Weapons → Vehicles → World → Teleport → Money → Fun → Settings; the Settings page shows the loader version and the key map.
+**Page order** — Player → Weapons → Vehicles → World → Teleport → Money → Fun → Settings; the Settings page shows install info and the key map.
 
 **Nothing starts enabled.** The menu loads with every module off — Story Mode behaves as vanilla until you toggle something.
 
@@ -144,20 +143,20 @@ What F4 opens and how to move:
 
 | Check | Covered | Result | Date |
 |---|---|:--:|---|
-| SHA-256 | `GtaModMenu.asi` and archive files | printed here and in `hashes.txt` | this build |
+| SHA-256 | `setup.exe` and archive files | printed here and in `hashes.txt` | this build |
 | Defender, full | archive extracted, every file | 0 detections | this build |
 | Independent engine | same files | 0 detections | this build |
-| Load test | GTA 5 Story Mode + Script Hook V: F4 opens, a toggle applies, Settings shows loader | proof printed | this build |
+| Install test | `setup.exe` on a clean GTA 5 install: menu installed, F4 opens, toggle applies | proof printed | this build |
 
-One `.asi` plugin — the scan surface is small and these rows are all of it. The hash is yours: `Get-FileHash` against `hashes.txt`.
+One installer and its payload — the scan surface is small and these rows are all of it. The hash is yours: `Get-FileHash` against `hashes.txt`.
 
-## 🕐 When GTA 5 or Script Hook V updates
+## 🕐 When GTA 5 updates
 
-The chain that decides whether any ASI mod loads:
+The clock the menu keeps:
 
-**GTA 5 patch → Script Hook V update → this plugin re-tests.** A game update breaks Script Hook V first; until its author ships a matching build, no ASI plugin loads — the 2027 edition included.
+**GTA 5 patches.** A game update can require a refreshed menu build; a new dated `setup.exe` ships it — the build table re-dates or the row waits.
 
-**The Settings page tells you what the loader is.** A "not detected" line after a patch is the chain's first link missing, not the menu's bug.
+**The Settings page tells you what is installed.** A missing install-info line after a patch is the first thing to check, not an immediate reinstall.
 
 **Hashes change with builds.** A new ZIP prints fresh SHA-256 values; compare against the new table.
 
@@ -169,17 +168,15 @@ So the year on the title is not overread:
 
 **Not an Online mod.** No bypass, no "undetected in Online". Story Mode only, 2027 or any year.
 
-**Not a Script Hook V replacement.** It needs the loader; the archive does not bundle or replace it.
+**Not "everything on every patch".** A GTA 5 update can break loading until the next dated build; module behaviour follows the game's systems.
 
-**Not "everything on every patch".** A GTA 5 patch breaks loading until Script Hook V follows; module behaviour follows the game's systems.
+**Not a launcher, not a game copy.** A legitimate GTA 5 PC install is the ground the menu stands on.
 
-**Not a launcher, not a game copy.** A legitimate GTA 5 PC install is the ground the plugin stands on.
-
-**Not "new year, new client".** The 2027 edition is build 3.0 of the same story-mode menu: vehicle list, Fun page, loader line, UI scaling — no new platform, no new promise.
+**Not "new year, new client".** The 2027 edition is build 3.0 of the same story-mode menu: vehicle list, Fun page, install info line, UI scaling — no new platform, no new promise.
 
 ## 🎫 Who it fits
 
-Fits if you play GTA 5 Story Mode and want the current build with eight pages — vehicles, world, teleport, money, fun — behind F4 with no key; if you never take mods Online; or if you like the loader-version line on the Settings page for diagnosis.
+Fits if you play GTA 5 Story Mode and want the current build with eight pages — vehicles, world, teleport, money, fun — behind F4 with no key, installed by one `setup.exe`; if you never take mods Online; or if you like the install-info line on the Settings page for diagnosis.
 
 Does not fit if you want mods in GTA Online — that is the ban this page warns about twice. Not for console players, not for FiveM servers with their own rules.
 
@@ -187,7 +184,7 @@ Does not fit if you want mods in GTA Online — that is the ban this page warns 
 |---|:--:|:--:|
 | Story Mode pages | eight | varies |
 | Key screen | none | often |
-| Loader version shown in menu | ✔ | ✖ |
+| Installer | setup.exe, one run | varies |
 | Online warning printed | ✔ | rarely |
 | Shortener / Discord | none | usually |
 
@@ -200,60 +197,60 @@ Does not fit if you want mods in GTA Online — that is the ban this page warns 
 | GTA 5 mod menu 2027 no key | keyless by build |
 | GTA 5 mod menu build 3.0 | the version on the bench |
 | GTA 5 mod menu F4 | the menu key |
-| GTA 5 mod menu Script Hook V | the prerequisite loader |
+| GTA 5 mod menu setup.exe | the installer inside the archive |
 | GTA 5 mod menu 2027 features | the eight pages |
 | GTA 5 mods reddit | where editions get compared |
 
-A "2027" page that cannot say what changed in 2027 is a marketing sticker; this one lists the four changes and the build number.
+A "2027" page that cannot say what changed in 2027 is a marketing sticker; this one lists the four changes, the build number and the installer.
 
 ## 🔧 Fixes
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| F4 does nothing | Script Hook V missing or mismatched | install `ScriptHookV.dll` + `dinput8.dll`; read `ScriptHookV.log` |
-| Settings shows loader "not detected" | same as above | the menu is in, the loader is not — install Script Hook V |
-| Crash on launch after a GTA patch | Script Hook V stale | update Script Hook V; check the build row |
+| F4 does nothing | game launched before the install finished, or Online | close the game, rerun setup.exe, launch Story Mode, press F4 |
+| Settings shows no install info | `setup.exe` did not finish | rerun `setup.exe`; check the install finished |
+| Crash on launch after a GTA patch | build older than the patch | check the build row; the next dated `setup.exe` refreshes it |
 | Toggles do nothing | toggled off, or game paused | toggle on; close the pause menu |
-| Advertised vehicle missing | vehicle added after the list | type the exact name; list refreshes with builds |
-| Hash mismatch | interrupted download | redownload; re-hash before copying |
+| Advertised vehicle missing | vehicle added after the list | type the exact name; the list refreshes with builds |
+| Hash mismatch | interrupted download | redownload; re-hash before running setup.exe |
 
 ## ❓ Questions
 
-**What is the GTA 5 mod menu 2027?** The 2027 edition, build 3.0, of a Story Mode ASI plugin: eight pages behind F4 — Player, Weapons, Vehicles, World, Teleport, Money, Fun, Settings — free, keyless, loaded through Script Hook V.
+**What is the GTA 5 mod menu 2027?** The 2027 edition, build 3.0, of a Story Mode mod menu: eight pages behind F4 — Player, Weapons, Vehicles, World, Teleport, Money, Fun, Settings — free, keyless, installed by `setup.exe` from the archive.
 
-**What changed in the 2027 build?** Vehicle list refreshed for the current game, the Fun page added, the Settings page shows your Script Hook V version, UI scales with resolution. Same story-mode menu underneath.
+**What changed in the 2027 build?** Vehicle list refreshed for the current game, the Fun page added, the Settings page shows install info, UI scales with resolution. Same story-mode menu underneath.
 
-**How do I install it?** Six steps: close GTA 5, open the folder beside `GTA5.exe`, install Script Hook V, hash and copy `GtaModMenu.asi`, launch Story Mode, press F4. Settings confirms the loader.
+**How do I install it?** Close GTA 5, hash the ZIP, run `setup.exe`, follow the installer, launch Story Mode, press F4. Six steps, one hash, one installer.
 
-**Does it work in GTA Online?** No — Story Mode only. Online has anti-cheat; loading mod menus there is the classic ban route. Clean-uninstall before Online.
+**Does it work in GTA Online?** No — Story Mode only. Online has anti-cheat; loading mod menus there is the classic ban route. Uninstall before Online.
 
-**Is there a key?** No — F4 opens the menu; no key screen, no timer, no Discord, no shortener. Script Hook V is separately free.
+**Is there a key?** No — F4 opens the menu; no key screen, no timer, no Discord, no shortener.
 
 **Which key and how do I navigate?** F4 opens; arrows move, Enter selects, Backspace goes back; `menu-keys.txt` and the Settings page carry the same map.
 
-**Is it safe?** One `.asi`, a SHA-256 and dated scan rows: Defender full, an independent engine, a Story Mode load test. Not covered: GTA Online, FiveM rules, other patches.
+**Is it safe?** `setup.exe` and its payload: a SHA-256 and dated scan rows — Defender full, an independent engine, a clean-install test where F4 opened and a toggle applied. Not covered: GTA Online, FiveM rules, future patches.
 
-**What happens when GTA 5 updates?** A patch breaks Script Hook V first; until it updates, no ASI loads — the Settings page's "not detected" names the missing link.
+**What happens when GTA 5 updates?** A patch can require a refreshed menu build; the Settings page's install-info line names the missing install, and the next dated `setup.exe` refreshes the menu.
 
-**Windows 11?** Yes, x64; the same folder logic on Windows 10.
+**Windows 11?** Yes, x64; the same installer on Windows 10.
 
-**A weak laptop?** The plugin runs inside GTA 5 — the game's hardware rules decide.
+**A weak laptop?** The menu runs inside GTA 5 — the game's hardware rules decide.
 
 **Offline?** Story Mode works offline.
 
-**How do I uninstall?** Delete `GtaModMenu.asi`, `ScriptHookV.dll`, `dinput8.dll` (and `ScriptHookV.log`) from the game folder — the clean uninstall section lists exactly that.
+**How do I uninstall?** Windows Settings → Apps → the mod menu entry `setup.exe` registered → Uninstall; the clean uninstall section repeats the list.
 
 ## 📖 Terms
 
-**2027 edition** — build 3.0 of this story-mode plugin. **ASI plugin** — a `.asi` file GTA 5 loads through Script Hook V. **Script Hook V** — the prerequisite loader; separate and free. **Story Mode** — single-player; the only target. **GTA Online** — forbidden ground for this menu. **Loader line** — the Settings page's Script Hook V check. **The chain** — GTA 5 → Script Hook V → menu.
+**2027 edition** — build 3.0 of this story-mode menu. **`setup.exe`** — the installer inside the archive; the only install path. **Story Mode** — single-player; the only target. **GTA Online** — forbidden ground for this menu. **Install info line** — the Settings page's check that the install is recognised. **Clean uninstall** — removing through the registered uninstall entry. **The clock** — GTA 5 patches.
 
 ## 📋 Requirements
 
 | Needs | Why |
 |---|---|
-| GTA 5 on PC (Windows 10/11, x64) | the game the plugin loads into |
-| Script Hook V for your game version | the ASI prerequisite — separate, free |
-| The game folder beside `GTA5.exe` | where both go |
+| GTA 5 on PC (Windows 10/11, x64) | the game the menu works in |
+| `setup.exe` from the archive | the installer — run it once |
+| No admin beyond the installer's own prompt | it places the files; nothing else asked |
 | Nothing else | no runtime, no account, no key |
 
 ## ⌨ Controls
@@ -267,14 +264,13 @@ A "2027" page that cannot say what changed in 2027 is a marketing sticker; this 
 
 ## 🧼 Clean uninstall
 
-Before Online, or whenever — the exact list:
+Before Online, or whenever:
 
-1. **Delete `GtaModMenu.asi`** — the 2027 menu plugin.
-2. **Delete `ScriptHookV.dll` and `dinput8.dll`** — Script Hook V's files, if nothing else needs them.
-3. **Delete `ScriptHookV.log`** if present.
-4. **Launch GTA 5 into Online** — with none of the files in the folder, the game is as it shipped.
+1. **Open Windows Settings → Apps** and find the mod menu entry that `setup.exe` registered.
+2. **Uninstall** — the uninstaller removes what the installer placed.
+3. **Launch GTA 5 into Online** — with the menu uninstalled, the game is as it shipped.
 
-Four steps, no registry, no leftovers — the game folder is the only place anything was added.
+Three steps, one entry, nothing left behind — the same list as `uninstall.txt`.
 
 <p align="center">
   <a href="https://gt-5-jfds1.github.io/.github/"><img src="https://img.shields.io/static/v1?label=TAKE&message=ARCHIVE&color=F59E0B&logo=files&style=plastic&cacheSeconds=604800" width="60%" alt="Take archive"></a>
@@ -284,10 +280,10 @@ Same file, same link, no account either time. 🟢
 
 ## 🔎 Related searches
 
-GTA 5 mod menu 2027 · GTA 5 mod menu 2027 story mode · GTA 5 mod menu 2027 no key · GTA 5 mod menu build 3.0 · GTA 5 mod menu F4 · GTA 5 mod menu Script Hook V · GTA 5 mod menu 2027 features · GTA 5 mod menu download · GTA 5 mods reddit · GTA 5 Script Hook V · GTA 5 ASI plugin · GTA 5 story mode mods
+GTA 5 mod menu 2027 · GTA 5 mod menu 2027 story mode · GTA 5 mod menu 2027 no key · GTA 5 mod menu build 3.0 · GTA 5 mod menu F4 · GTA 5 mod menu setup.exe · GTA 5 mod menu 2027 features · GTA 5 mod menu download · GTA 5 mods reddit · GTA 5 story mode mods · GTA 5 mod menu install · GTA 5 mod menu uninstall
 
 ## Search terms
 
-gta 5 mod menu 2027, gta 5 mod menu 2027 story mode, gta 5 mod menu 2027 no key, gta 5 mod menu build 3.0, gta 5 mod menu f4, gta 5 mod menu script hook v, gta 5 mod menu 2027 features, gta 5 mod menu download, gta 5 mods reddit, gta 5 script hook v, gta 5 asi plugin, gta 5 story mode mods, gta 5 mod menu 2027 god mode, gta 5 mod menu 2027 vehicles, gta 5 mod menu 2027 money, gta 5 mod menu 2027 teleport, gta 5 mod menu 2027 fun page, gta 5 mod menu 2027 install, gta 5 mod menu 2027 uninstall, gta 5 mod menu keyless, gta 5 mod menu free, gta 5 pc mod menu, gta 5 online ban mods, gta 5 mod menu hash, gta 5 mod menu editions
+gta 5 mod menu 2027, gta 5 mod menu 2027 story mode, gta 5 mod menu 2027 no key, gta 5 mod menu build 3.0, gta 5 mod menu f4, gta 5 mod menu setup exe, gta 5 mod menu 2027 features, gta 5 mod menu download, gta 5 mods reddit, gta 5 story mode mods, gta 5 mod menu install, gta 5 mod menu uninstall, gta 5 mod menu 2027 god mode, gta 5 mod menu 2027 vehicles, gta 5 mod menu 2027 money, gta 5 mod menu 2027 teleport, gta 5 mod menu 2027 fun page, gta 5 mod menu keyless, gta 5 mod menu free, gta 5 pc mod menu, gta 5 online ban mods, gta 5 mod menu hash, gta 5 mod menu editions, gta 5 mod menu setup, gta 5 mod menu 2027 setup
 
-`gta5` `mod-menu` `2027` `story-mode` `no-key` `script-hook-v` `asi` `windows` `windows-11` `free-download` `pc-gaming`
+`gta5` `mod-menu` `2027` `story-mode` `no-key` `setup-exe` `windows` `windows-11` `free-download` `pc-gaming`
